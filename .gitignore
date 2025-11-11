@@ -1,5 +1,9 @@
 venv/
+.env
+dev.db
+routes/
 
-# ignoring app caches to avoid conflict during deployment
+# ignoring app caches and migrations to avoid conflict during deployment
 !**/__pycache__**
 **/__pycache__/**
+migrations/
