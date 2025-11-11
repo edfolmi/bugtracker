@@ -1,0 +1,5 @@
+venv/
+
+# ignoring app caches to avoid conflict during deployment
+!**/__pycache__**
+**/__pycache__/**
