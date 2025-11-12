@@ -62,7 +62,7 @@ def login():
 
     user = User.query.filter_by(username=username).first()
     if user and user.check_password(password):
-        token = create_access_token(user.id)
+        token = create_access_token(str(user.id))
         
         return jsonify({
             'status': True,
